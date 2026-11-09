@@ -1,0 +1,10 @@
+[Unit]
+Description=Uptime Kuma Pod
+
+[Pod]
+PodName=uptime
+Network=uptime.network
+PublishPort=3001:3001
+
+[Install]
+WantedBy=default.target

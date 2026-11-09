@@ -1,0 +1,15 @@
+[Unit]
+Description=Uptime Kuma
+
+[Container]
+AutoUpdate=registry
+ContainerName=uptime
+Image:docker.io/louislam/uptime-kuma:2
+Pod=uptime.pod
+Volume=uptime-data.volume:/data
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

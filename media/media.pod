@@ -15,6 +15,9 @@ PublishPort=8989:8989
 PublishPort=8266:8266
 PublishPort=8265:8265
 PublishPort=6868:6868
+PublishPort=8090:8090
+PublishPort=8099:8099
+PublishPort=13378:13378
 
 [Install]
 WantedBy=default.target
